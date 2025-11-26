@@ -1,0 +1,16 @@
+# Ignore SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Ignore user uploads
+uploads/
+generated_cards/
+
+# Ignore environment configs
+.env
+.env.*
+
+# Misc unnecessary files
+.DS_Store
+Thumbs.db
